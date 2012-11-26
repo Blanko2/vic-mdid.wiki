@@ -1,3 +1,4 @@
 you will need the libs located here:
-http://www.mediafire.com/?gw9sxzmp3poxuvd
-Instructions are inside as well
+http://www.mediafire.com/download.php?rkaax3s4ts7fcyt
+Instructions are inside as well -- You will need to install the digitalnz api yourself
+python setup.py install
