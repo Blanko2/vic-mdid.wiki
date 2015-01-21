@@ -1,3 +1,5 @@
-you will need the libs located here:
-http://www.mediafire.com/download.php?rkaax3s4ts7fcyt
-Instructions are inside as well -- There is no longer any need to install the digitalNZ api
+The Victoria University of Wellington extension of MDID requires:
+Python 2.6 or higher https://www.python.org/
+Java https://java.com/en/download/
+Django https://www.djangoproject.com/
+requests http://docs.python-requests.org/en/latest/index.html
