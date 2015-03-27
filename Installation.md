@@ -12,25 +12,25 @@ install mod_wsgi and enable it in Apache.
 Clone the repository to whatever folder you want it to live in and enable the site in Apache.
 A basic configuration for Vic-Mdid should look like:
 
-`
 
-<VirtualHost *:80>
-    ServerAdmin webmaster@vic-did.ac.nz
-    ServerName vic-did.ac.nz
-    ServerAlias *.vic-did.ac.nz
 
-    WSGIScriptAlias / /your/vic/location/apache/mdid_wsgi.py
+`<VirtualHost *:80>`
+    `ServerAdmin webmaster@vic-did.ac.nz`
+    `ServerName vic-did.ac.nz`
+    `ServerAlias *.vic-did.ac.nz`
 
-    Alias /mdid/static/ /your/vic/location/rooibos/static/
+    `WSGIScriptAlias / /your/vic/location/apache/mdid_wsgi.py`
 
-    <Directory />
-        Require all granted
-    </Directory>
-    <Location "/static/">
-        Options -Indexes
-    </Location>
-</VirtualHost>
-`
+    `Alias /mdid/static/ /your/vic/location/rooibos/static/`
+
+    `<Directory />`
+        `Require all granted`
+    `</Directory>`
+    `<Location "/static/">`
+        `Options -Indexes`
+    `</Location>`
+`</VirtualHost>`
+
 ***
 #Configuring Vic-Mdid
 
