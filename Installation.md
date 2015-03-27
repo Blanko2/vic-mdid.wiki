@@ -25,7 +25,7 @@ A basic configuration for Vic-Mdid should look like:
             Require all granted
         </Directory>
         <Location "/static/">
-            `Options -Indexes
+            Options -Indexes
         </Location>
     </VirtualHost>
 
