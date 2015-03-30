@@ -24,7 +24,7 @@ as far as 1.5, at LEAST, so possibly earlier
 ====================================================================================
 At the moment rooibos/settings_local.py contains a few key items: it has the API keys
 for some of the databases and a few settings to change the way the system works
-if the system is running behing a proxy, you should inform it by changing
+if the system is running behind a proxy, you should inform it by changing
 PROXY to True.
 DEBUG works in the same way for Debug mode.
 MOBILE_ENABLED is for when the mobile extension is fully completed. At the moment
