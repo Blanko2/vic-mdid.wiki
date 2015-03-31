@@ -1,3 +1,7 @@
+> Note to vic-mdid devs: please check https://github.com/hanleybrand/rooibos/tree/dj16 which includes a slew of updates from jmu-cit; JMU is planning to start a new repo based off of django 1.6 or 1.7, and it will be based off of the j16 branch in my fork, or off of Andreas' branch at https://github.com/knabar/fynbos/tree/django1.6 
+
+> Both of the above also have support for replacing PIL with Pillow and python-MySQLdb with pymysql 
+
 OBSOLETE ERROR{
     Mdid was built with PIL, which is no longer updated -- eventually this will need to be
     updated to use PILLOW, the fork of PIL which is still updated, but for now, the
@@ -7,6 +11,9 @@ OBSOLETE ERROR{
     short term fix:Uninstall all instances of PIL and install it via easy_install
     long term fix: change all instances of "import Image" to "from PIL import Image"
 }
+
+
+
 
 ==================================================================================
 Mdid is using Django 1.2.3 - current Django version is 1.7, needs to be updated, but
